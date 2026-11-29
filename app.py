@@ -6,6 +6,7 @@ from docx.shared import Pt, RGBColor
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from pptx import Presentation
 from io import BytesIO
+from deep_translator import GoogleTranslator
 
 # -------------------------
 # Lexai 자동 번역 함수
